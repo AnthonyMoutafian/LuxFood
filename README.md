@@ -1,70 +1,41 @@
-# Getting Started with Create React App
+<h1 align="center">🍔 LuxFood</h1>
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+<p align="center">
+  A React food ordering website that remembers your selections between visits.
+</p>
 
-## Available Scripts
+<p align="center">
+  <a href="https://lux-food.vercel.app/"><strong>Explore the Live Demo ↗</strong></a>
+</p>
 
-In the project directory, you can run:
+---
 
-### `npm start`
+## About LuxFood
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+LuxFood is a frontend portfolio project that recreates the experience of ordering food online. Browse the menu, choose what you’d like to order, and return to your selections after refreshing the page.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## ✨ Project Highlights
 
-### `npm test`
+- **Browse the menu** and discover what’s available.
+- **Build your order** by selecting the food you want.
+- **Pick up where you left off** with order data saved in your browser.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## 🛠️ Built With
 
-### `npm run build`
+| Technology | Role in LuxFood |
+| --- | --- |
+| **React** | Builds the menu and ordering interface with reusable components |
+| **JavaScript** | Handles user interactions and updates order state |
+| **CSS** | Styles the layout and components |
+| **localStorage** | Keeps order data available across page refreshes |
+| **Vercel** | Hosts the live demo |
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## 💡 Behind the Project
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+I built LuxFood to practice turning a menu into an interactive ordering experience. The main technical focus was keeping React state in sync with `localStorage` so saved selections could be restored when the page loads again.
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+---
 
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+<p align="center">
+  Built by <strong>Anthony Moutafian</strong>
+</p>
